@@ -81,4 +81,9 @@ describe('api errors', () => {
     expect(friendlyError(502, null)).toMatch(/try again/i)
     expect(friendlyError(500, { detail: 'secret internal detail' })).not.toMatch(/secret/)
   })
+
+  it('tells people when they must sign in again or are not on the list', () => {
+    expect(friendlyError(401, null)).toMatch(/sign in again/i)
+    expect(friendlyError(403, { detail: 'This account is not on the access list.' })).toMatch(/access list/)
+  })
 })

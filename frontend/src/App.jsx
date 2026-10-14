@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import useAnalysis from './hooks/useAnalysis'
+import useAuth from './hooks/useAuth'
 import TopBar from './components/TopBar'
 import { DEFAULT_SETTINGS } from './config'
 import { toRequestPortfolio } from './lib/portfolio'
@@ -8,6 +9,7 @@ import BuildPage from './pages/BuildPage'
 import ReportPage from './pages/ReportPage'
 
 export default function App() {
+  const auth = useAuth()
   const [step, setStep] = useState('build')
   const [items, setItems] = useState([])
   const [settings, setSettings] = useState(DEFAULT_SETTINGS)
@@ -26,9 +28,25 @@ export default function App() {
     setStep('report')
   }
 
+  if (auth.status === 'loading') return null
+
+  if (auth.status === 'signedOut') {
+    return (
+      <main className="center-page">
+        <h1>RiskLens</h1>
+        {auth.configured ? (
+          <button className="btn primary" onClick={auth.signIn}>Sign in with Google</button>
+        ) : (
+          <p className="note warn">Sign-in is not set up yet. Paste the Firebase settings into src/config.js (see the README).</p>
+        )}
+        {auth.error && <p className="note warn">{auth.error}</p>}
+      </main>
+    )
+  }
+
   return (
     <>
-      <TopBar step={step} enabled={{ build: true, analyse: analysis.request !== null, report: analysis.risk.status === 'ok' }} onStep={setStep} />
+      <TopBar step={step} enabled={{ build: true, analyse: analysis.request !== null, report: analysis.risk.status === 'ok' }} onStep={setStep} email={auth.user.email} onSignOut={auth.signOut} />
       {step === 'build' && (
         <BuildPage items={items} settings={settings} onItems={setItems} onSettings={setSettings} onCalculate={calculate} />
       )}

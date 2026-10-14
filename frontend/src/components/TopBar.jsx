@@ -4,7 +4,7 @@ const STEPS = [
   { id: 'report', label: 'Report' },
 ]
 
-export default function TopBar({ step, enabled, onStep }) {
+export default function TopBar({ step, enabled, onStep, email, onSignOut }) {
   return (
     <header className="top">
       <div className="top-inner">
@@ -29,6 +29,9 @@ export default function TopBar({ step, enabled, onStep }) {
             </button>
           ))}
         </nav>
+        <div className="grow" />
+        <span className="muted user-email">{email}</span>
+        <button className="btn small" onClick={onSignOut}>Sign out</button>
       </div>
     </header>
   )

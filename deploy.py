@@ -4,9 +4,10 @@ from datetime import datetime, timezone
 
 from backend.app.config import PROJECT_ID
 
-USAGE = "usage: python deploy.py api|pipeline"
+USAGE = "usage: python deploy.py api|pipeline|web"
 REGION = "europe-west1"
 REPO = f"{REGION}-docker.pkg.dev/{PROJECT_ID}/risklens"
+API_URL = "https://risklens-api-935079797801.europe-west1.run.app"
 
 TARGETS = {
     "api": {
@@ -16,6 +17,16 @@ TARGETS = {
             "gcloud run deploy risklens-api --project {project} --region {region} "
             "--image {image} --no-allow-unauthenticated --port 8080 --memory 2Gi --cpu 2 --timeout 300 "
             "--set-secrets GNEWS_API_KEY=gnews-api-key:latest"
+        ),
+    },
+    "web": {
+        "name": "risklens-web",
+        "dockerfile": "backend/gateway/Dockerfile",
+        "deploy": (
+            "gcloud run deploy risklens-web --project {project} --region {region} "
+            "--image {image} --allow-unauthenticated --port 8080 --memory 512Mi --cpu 1 --timeout 300 "
+            "--service-account risklens-web@{project}.iam.gserviceaccount.com "
+            "--set-env-vars API_URL=" + API_URL + ",FIREBASE_PROJECT_ID={project}"
         ),
     },
     "pipeline": {

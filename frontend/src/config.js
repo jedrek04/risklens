@@ -8,7 +8,19 @@ export const LIMITS = {
   days: { min: 150, max: 4000, label: 'History (days)' },
 }
 
-// in development the Vite dev server forwards /api to Cloud Run (see vite.config.js). for a deployed site set VITE_API_URL.
-export const API_URL = import.meta.env.VITE_API_URL ?? (import.meta.env.DEV ? '/api' : '')
+// the website and the API share one address: the gateway serves the pages and forwards /api (see backend/gateway).
+// in development the Vite dev server forwards /api to the deployed gateway (see vite.config.js).
+export const API_URL = import.meta.env.VITE_API_URL ?? '/api'
 
 export const HORIZON_CHOICES = [10, 30, 90]
+
+// Firebase web app settings. these are public identifiers, not secrets.
+// Firebase console > Project settings > Your apps > Web app > SDK setup and configuration
+export const FIREBASE_CONFIG = {
+  apiKey: 'AIzaSyDq1TAT_7zP9LBT0AYNI1Ij36e1j7ckpUg',
+  authDomain: 'risklens-498721.firebaseapp.com',
+  projectId: 'risklens-498721',
+  appId: '1:935079797801:web:2f7938d03e97d87b63a838',
+}
+
+export const isFirebaseConfigured = () => Boolean(FIREBASE_CONFIG.apiKey && FIREBASE_CONFIG.appId)

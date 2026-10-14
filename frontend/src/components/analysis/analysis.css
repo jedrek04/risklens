@@ -99,7 +99,6 @@
 @media (prefers-reduced-motion: reduce) { .drawer { transition: none; } }
 .drawer h3 { margin: 4px 0 4px; font-size: 19px; }
 .drawer .close { float: right; }
-.btn.small { padding: 5px 10px; font-size: 12.5px; border-radius: 8px; }
 .lede.tight { margin: 0 0 14px; }
 .z-row { display: grid; grid-template-columns: 120px 1fr 52px; align-items: center; gap: 10px; margin: 10px 0; font-size: 13px; }
 .z-track { position: relative; height: 12px; background: var(--s2); border-radius: 6px; }
