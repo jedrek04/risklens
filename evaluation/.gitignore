@@ -1,0 +1,11 @@
+# downloaded prices
+data/
+# anything with headline text
+inputs/*private*
+inputs/*titles*
+maintainer/*private*
+maintainer/*titles*
+maintainer/*labeling_sheet*
+maintainer/*second_rater*
+*.ipynb_checkpoints/
+venv_eval/
