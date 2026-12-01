@@ -33,7 +33,7 @@ export default function useAuth() {
     } catch (e) {
       // closing the window is not an error worth showing
       if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') {
-        setError('Sign-in did not work. Please try again.')
+        setError(`Sign-in did not work (${e.code ?? 'unknown error'}). Please try again.`)
       }
     }
   }, [])
