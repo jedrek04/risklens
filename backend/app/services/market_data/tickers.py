@@ -67,6 +67,14 @@ TICKERS = {
         {"symbol": "IS3N.DE", "name": "iShares Core EM IMI"},
         {"symbol": "SSAC.L", "name": "iShares MSCI ACWI UCITS"},
         {"symbol": "VWRA.L", "name": "Vanguard FTSE All World Acc"},
+        {"symbol": "EPOL", "name": "iShares MSCI Poland (EPOL)"},
+        {"symbol": "INDA", "name": "iShares MSCI India (INDA)"},
+        {"symbol": "MCHI", "name": "iShares MSCI China (MCHI)"},
+        {"symbol": "EWJ", "name": "iShares MSCI Japan (EWJ)"},
+        {"symbol": "EWZ", "name": "iShares MSCI Brazil (EWZ)"},
+        {"symbol": "EWG", "name": "iShares MSCI Germany (EWG)"},
+        {"symbol": "EWY", "name": "iShares MSCI South Korea (EWY)"},
+        {"symbol": "EWT", "name": "iShares MSCI Taiwan (EWT)"},
     ],
 
     "etf_dividend": [

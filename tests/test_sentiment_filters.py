@@ -63,3 +63,11 @@ def test_commodities_may_match_in_the_description():
     gold = build_asset("GC=F")
 
     assert is_relevant(article("Markets wrap: metals in focus", "gold prices slipped on Monday"), gold)
+
+
+def test_plural_forms_of_a_term_match():
+    eem = build_asset("EEM")
+    gdx = build_asset("GDX")
+
+    assert is_relevant(article("Emerging markets rally as ETF inflows rise"), eem)
+    assert is_relevant(article("Gold miners rally as bullion hits record, fund inflows"), gdx)

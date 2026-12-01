@@ -15,7 +15,7 @@ CUT_AT = re.compile(
     r"common stock|Capital Stock|\d+\.\d+%)"
 )
 SUFFIXES = re.compile(
-    r"\s+(Incorporated|Inc\.?|Corporation|Corp\.?|Company|Co\.?|Ltd\.?|Limited|LLC|plc|PLC|Holdings?|Group)$"
+    r"\s+(Incorporated|Inc\.?|Corporation|Corp\.?|Company|Co\.?|Ltd\.?|Limited|LLC|plc|PLC|Holdings?|Group|&)$"
 )
 
 GENERIC_FIRST_WORDS = {
@@ -51,9 +51,37 @@ OVERRIDES = {
     "EEM": ('"emerging markets"', ("emerging market",)),
     "VWO": ('"emerging markets"', ("emerging market",)),
     "IWDA.AS": ('"MSCI World" OR "global stocks"', ("msci world", "global stocks")),
+    "JNJ": ('"Johnson & Johnson"', ("johnson & johnson",)),
+    "PG": ('"Procter & Gamble"', ("procter & gamble", "procter and gamble")),
+    "T": ('"AT&T"', ("at&t",)),
+    "WFC": ('"Wells Fargo"', ("wells fargo",)),
+    "JPM": ('"JPMorgan" OR "JP Morgan"', ("jpmorgan", "jp morgan")),
+    "XLK": ('"tech stocks" OR "technology sector"', ("tech stocks", "technology sector")),
+    "XLF": ('"financial stocks" OR "bank stocks"', ("financial stocks", "bank stocks", "financial sector")),
+    "XLV": ('"healthcare stocks" OR "health care stocks"', ("healthcare stocks", "health care stocks", "healthcare sector")),
+    "XLP": ('"consumer staples"', ("consumer staples",)),
+    "XLY": ('"consumer discretionary"', ("consumer discretionary",)),
+    "XLRE": ('REITs OR "real estate stocks"', ("reit", "real estate stocks")),
+    "XLU": ('"utility stocks" OR "utilities sector"', ("utility stocks", "utilities sector")),
+    "XLC": ('"communication services" AND (sector OR stocks)', ("communication services",)),
+    "XLI": ('"industrial stocks" OR "industrial sector"', ("industrial stocks", "industrial sector")),
+    "XLB": ('"materials stocks" OR "materials sector"', ("materials stocks", "materials sector")),
+    "ARKK": ('"ARK Innovation" OR "Cathie Wood"', ("ark innovation", "cathie wood")),
     "ACWI": ('"MSCI ACWI" OR "global stocks"', ("msci acwi", "global stocks")),
     "VT": ('"MSCI ACWI" OR "global stocks"', ("msci acwi", "global stocks")),
 }
+
+
+# fund provider and wrapper words dropped from an etf name to get its theme
+ETF_NOISE = re.compile(
+    r"\b(iShares|Vanguard|SPDR|Invesco|VanEck|Global X|First Trust|ProShares|Schwab|ARK|Sprott|Amplify|Bitwise|"
+    r"ETFMG|ROBO Global|JPMorgan|Select Sector|Index Fund|ETF|UCITS|Acc|Dist|Core)\b",
+    re.IGNORECASE,
+)
+
+
+def etf_theme(name: str) -> str:
+    return re.sub(r"\s+", " ", ETF_NOISE.sub(" ", name)).strip()
 
 
 # headlines that match the name but are about something else
@@ -75,14 +103,29 @@ class NewsAsset:
     title_only: bool = False
 
 
+def tidy(name: str) -> str:
+    name = re.sub(r"(?i)\.com\b", "", name) if len(name) > 7 else name
+    name = re.sub(r"(?<=\w)[’']s\b", "", name)
+    name = name.replace(".", "")
+    name = re.sub(r"\s+&\s+|\s+&$", " ", name)
+    return re.sub(r"\s+", " ", name).strip()
+
+
 def clean_name(name: str) -> str:
     name = re.sub(r"\s*\([^)]*\)", "", name)
     name = CUT_AT.split(name)[0].strip()
     while True:
         shorter = SUFFIXES.sub("", name).strip()
         if shorter == name:
-            return name
+            return tidy(name)
         name = shorter
+
+
+def main_word(name: str) -> str:
+    words = name.split()
+    if len(words) > 1 and len(words[0]) >= 4 and words[0].lower() not in GENERIC_FIRST_WORDS:
+        return words[0]
+    return name
 
 
 def aliases(name: str) -> tuple[str, ...]:
@@ -123,13 +166,15 @@ def build_asset(ticker: str) -> NewsAsset:
     base = ticker.split(".")[0]
 
     if category.startswith("etf") or category == "market_indexes":
-        return NewsAsset(ticker, name, category, f'"{base}" AND (ETF OR fund)', (base,), True, True)
+        theme = etf_theme(name)
+        return NewsAsset(ticker, name, category, f'"{theme}" AND (ETF OR ETFs OR fund OR stocks)', (theme.lower(),), False, True)
 
     names = aliases(name)
     terms = names + (base,) if len(base) >= 3 and base.isalpha() else names
-    quoted = " OR ".join(f'"{n}"' for n in names)
+    main = main_word(name)
+    main = main.capitalize() if main.isupper() and len(main) > 3 else main
     return NewsAsset(
-        ticker, name, category, f"({quoted}) AND (stock OR stocks OR shares OR earnings)", terms, True, True,
+        ticker, name, category, f'"{main}" AND (stock OR stocks OR shares OR earnings)', terms, True, True,
         EXCLUDES.get(ticker),
         True,
     )

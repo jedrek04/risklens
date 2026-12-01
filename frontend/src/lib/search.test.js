@@ -5,8 +5,8 @@ import { groupCounts, searchAssets } from './search'
 import { validateSettings } from './settings'
 
 describe('ticker data', () => {
-  it('has all 707 assets, each with a known category', () => {
-    expect(tickers).toHaveLength(707)
+  it('has all 715 assets, each with a known category', () => {
+    expect(tickers).toHaveLength(715)
     for (const t of tickers) expect(CATEGORY_LABELS[t.category], t.symbol).toBeDefined()
   })
 

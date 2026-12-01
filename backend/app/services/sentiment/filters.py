@@ -11,7 +11,8 @@ BLOCKED_TITLES = re.compile(
 
 def _mentions(text: str, terms: tuple[str, ...], case_sensitive: bool) -> bool:
     flags = 0 if case_sensitive else re.IGNORECASE
-    return any(re.search(rf"(?<!\w){re.escape(t)}(?!\w)", text, flags) for t in terms)
+    plural = "" if case_sensitive else "s?"
+    return any(re.search(rf"(?<!\w){re.escape(t)}{plural}(?!\w)", text, flags) for t in terms)
 
 
 def is_relevant(article: dict, asset: NewsAsset) -> bool:
