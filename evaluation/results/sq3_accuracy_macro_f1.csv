@@ -1,0 +1,4 @@
+metric,value,ci_low,ci_high
+accuracy,0.65,0.5816333576186576,0.712712840605846
+macro F1,0.654524758780371,0.5849629191118985,0.717287511102833
+majority class baseline accuracy (positive),0.425,,

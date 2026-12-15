@@ -1,0 +1,3 @@
+labels_by,n,accuracy,macro_f1
+author,100,0.61,0.6064588128618261
+second rater,100,0.56,0.5610868496999813

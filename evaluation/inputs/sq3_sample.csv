@@ -1,0 +1,201 @@
+id,url_sha1,ticker,category,source,published_at
+1,5354c7d1af5c833101929b2769539baa68927247,SMH,etf_tech,NDTV Profit,2026-11-27T15:43:56+00:00
+2,9e2329134393a1d6c381d32bef7753ac0d95ae4a,MSFT,stocks_us_technology,MarketScreener,2026-10-08T10:11:39+00:00
+3,9ec8ec8e36e8e25372d3249c42191cf154f4bc15,NVDA,stocks_us_technology,Investor's Business Daily,2026-11-27T13:07:17+00:00
+4,e83d9fce29a0beed88d86ede11293e2bed78853f,GC=F,commodities,Livemint,2026-11-28T09:53:27+00:00
+5,0be8f7f07c6548b1ac6767134c4b6ea50d2f8270,NVDA,stocks_us_technology,Livemint,2026-10-11T13:15:33+00:00
+6,02209d663b599f42ee3aab3280c6a31c5c5740bc,AAPL,stocks_us_technology,9to5Toys,2026-11-22T16:08:00+00:00
+7,2bbbd3ee9964240f62605f2a950f0e2608acaf40,GC=F,commodities,The Indian Express,2026-11-28T04:50:41+00:00
+8,1a8546f53de82291697fcb8cc7712fea7a548dc1,GC=F,commodities,CNBC TV18,2026-11-27T17:08:16+00:00
+9,43e8149e6ff976c8e16a802316a81084580fcc61,GC=F,commodities,Livemint,2026-10-24T06:37:55+00:00
+10,0b241e6d1192a29b1c7eb299cf5cf13438d6e8e5,BTC-USD,crypto,CNBC TV18,2026-10-12T04:56:02+00:00
+11,f23084d28be0f5ea71dffad11fa21f571f06d2a3,SPY,etf_broad,The New Indian Express,2026-12-07T17:22:46+00:00
+12,e63da923e85aa4fcf9586dc33a477365c9fa9623,CL=F,commodities,EUROPE SAYS,2026-10-11T18:42:23+00:00
+13,86235aa8a341371cfeae9f020e2b15c6a24733bf,SO,stocks_us_utilities,ANI (Asian News International),2026-11-27T23:20:11+00:00
+14,522b45b2683e6c94e4131ccf4a193354e00834b0,MSFT,stocks_us_technology,The Economic Times,2026-10-05T20:08:00+00:00
+15,8a42ea28a53ee96f4fe189217fcb7ae79d248d0d,AAPL,stocks_us_technology,CoinGape,2026-10-13T10:42:57+00:00
+16,ccaa09d0e82b811a1ff66367801593783a5015c9,NVDA,stocks_us_technology,Seeking Alpha,2026-10-13T13:36:19+00:00
+17,33af964eae6bd598426c07e6cb73ea98dad527e2,MSFT,stocks_us_technology,Investor's Business Daily,2026-10-05T14:59:03+00:00
+18,bcc8f782e2cac1343b988a0d36e62dbcda9effe6,AAPL,stocks_us_technology,Crypto News,2026-10-09T10:04:38+00:00
+19,601e85cebc795443f75915adcbdff0ada5dfb1c7,NVDA,stocks_us_technology,Investor's Business Daily,2026-10-12T20:53:39+00:00
+20,1d4f58d3235dacab5b680ed9bbb05f705dea5171,XLRE,etf_other_sectors,The Economic Times,2026-11-25T10:57:25+00:00
+21,696131c57eb1164900f11f5a1cbe81fa988cc25f,TLT,etf_bonds,The Economic Times,2026-12-03T07:38:00+00:00
+22,e696025a66aaaea4990f89823f4e2eb76b27e7ba,XLF,etf_other_sectors,MarketScreener,2026-11-24T15:38:28+00:00
+23,c3482a3fddd766073040dfee1a8f0f43be2d42fb,XLB,etf_energy_materials,Markets Insider,2026-11-30T00:05:42+00:00
+24,fe0134f5cbc58f963c1617b69d681d36cb47c0ac,TLT,etf_bonds,The Japan Times ,2026-10-10T02:34:38+00:00
+25,aae240128b5a5ede4439960402268d91084b7764,QQQ,etf_broad,The Expositor,2026-10-13T21:13:26+00:00
+26,c8dbeb6e54897018412debc1677e81f745ff2bb3,AAPL,stocks_us_technology,9to5Mac,2026-10-12T22:23:50+00:00
+27,063116bd71667df0a47feb84d0eacf5019e22832,BTC-USD,crypto,U.Today,2026-10-13T16:40:07+00:00
+28,348bcce74ef4e3df71394d9cf174b719ee3dd066,GC=F,commodities,India Today,2026-10-25T00:00:00+00:00
+29,d58e265f5ed76b8e00da254ebf1bcccbaf80b3a0,DIA,market_indexes,Investor's Business Daily,2026-10-09T21:49:29+00:00
+30,6ba3f9b3d628e6f449c9bad6525236007cefe3c2,CL=F,commodities,Free Press Journal,2026-10-12T05:30:14+00:00
+31,3e780d83495a160060f095c4b90c59d0a56b59ee,GC=F,commodities,Free Press Journal,2026-12-07T13:27:21+00:00
+32,4a6225cbf793e3e6306eba5c0105ec9f17e6bc23,XLY,etf_other_sectors,scanx.trade,2026-11-30T10:12:08+00:00
+33,a40fba0bae16eff9d51798e6c4cfc35622884605,IWDA.AS,etf_broad,Hindustan Times,2026-10-06T13:09:09+00:00
+34,20d7175a386ff59998f1916b612e4786c178af56,BTC-USD,crypto,The Economic Times,2026-11-28T17:24:00+00:00
+35,b431ea497743c593e10ff5173e1a8bad73c4aae0,BTC-USD,crypto,Cointelegraph,2026-11-27T22:12:51+00:00
+36,bc9c5671d35ca067f8566f83361c686ea82fe2cf,MSFT,stocks_us_technology,CNBC,2026-10-05T22:18:13+00:00
+37,13004ce2de6734db730836ae5240b0571ef2eddd,TLT,etf_bonds,The Economic Times,2026-11-27T22:55:00+00:00
+38,5228d7083c3fed2f08c74cb5ff35efcd8b80e9fd,QQQ,etf_broad,scanx.trade,2026-10-12T02:31:44+00:00
+39,8eee9b600dacc536d56c0723ed7a5b056dd22ca8,GC=F,commodities,The Economic Times,2026-10-24T07:36:10+00:00
+40,b413edbaaac19ed7150c1ffe936e2fd05dc9f5e4,HG=F,commodities,The Financial Express,2026-10-07T09:36:40+00:00
+41,831ca5ab7be8b7f44c7d5ca60f29246eca1335ed,GC=F,commodities,The Hindu Business Line,2026-10-16T08:01:01+00:00
+42,94ecd42c9a976dfb3e874b3659e5306094329fd7,TSLA,stocks_us_industrials,Investor's Business Daily,2026-10-06T11:57:48+00:00
+43,b0acad685b21f699188a3c33e73fc0a2e5e5fa1c,XLRE,etf_other_sectors,The Motley Fool Canada,2026-11-25T20:45:00+00:00
+44,2671e75166b967ffad0442d4ead4e169613484a7,DIA,market_indexes,Investor's Business Daily,2026-10-09T12:11:30+00:00
+45,1bd8aef105207796e1bbe57d5f454452ff5ef183,META,stocks_us_technology,MarketScreener,2026-10-08T14:43:09+00:00
+46,2d09dc7b818d1660bfbab7e294612f552e473808,DBK.DE,stocks_europe,Markets Insider,2026-10-16T04:25:17+00:00
+47,b54805be51aaa596241cf5f4990dbe84bf3f6357,CSPX.AS,etf_broad,The Economic Times,2026-10-14T01:01:00+00:00
+48,327d6c215068b01512a9d8cb55cd92d7d98ec2af,TLT,etf_bonds,MarketScreener,2026-10-13T08:53:23+00:00
+49,12a9cab4073cdcb9d541601e5fc3ac10989b9c5c,NVDA,stocks_us_technology,Seeking Alpha,2026-10-09T10:18:51+00:00
+50,588bc6451587911f8d1d42c9e45c8e20606e9adc,BTC-USD,crypto,CNBC TV18,2026-10-26T05:17:48+00:00
+51,dbbe9c40cc2501644749d208a775d1aa1a626cb5,CSPX.AS,etf_broad,ITV News,2026-10-14T04:02:00+00:00
+52,214b234bf0b905ecba3c302d9066eaa1792539b6,XRP-USD,crypto,U.Today,2026-11-25T14:00:59+00:00
+53,dcb24856201622e05a870532ab4fb933076d3c10,GC=F,commodities,Livemint,2026-11-28T12:53:17+00:00
+54,57f94ea69fb3336d99c93de0da4a7849e9510558,GC=F,commodities,Livemint,2026-11-27T18:14:12+00:00
+55,b354da09abd016c2000a2d801b24021a1e1a8cce,CSPX.AS,etf_broad,Seeking Alpha,2026-10-13T13:39:18+00:00
+56,5ad3f4626ba30e6e7b9768ab4d5fb7754e0a351d,GC=F,commodities,The Economic Times,2026-10-16T13:35:00+00:00
+57,c5191b4af4571070018f38aaea683f9c5e47d773,MSFT,stocks_us_technology,Seeking Alpha,2026-10-13T08:10:24+00:00
+58,2b93b49d866b355c959d26636818993b5acac89a,PANW,stocks_us_technology,MarketScreener,2026-10-16T00:00:00+00:00
+59,d1ceef51b3ec2884dd43c5e283b8c425920b383b,MSFT,stocks_us_technology,MarketScreener,2026-10-12T16:02:09+00:00
+60,b22299201197d15664293be850c9b9e04e71eefc,GC=F,commodities,The Economic Times,2026-10-14T13:30:00+00:00
+61,75bdd368eca149fc20148dfc78ef4525a56b094d,NVDA,stocks_us_technology,Investor's Business Daily,2026-10-09T22:54:11+00:00
+62,dca3f1b52871b9b821dfcc2cc87ff9626788cb7c,GC=F,commodities,Livemint,2026-11-27T10:34:18+00:00
+63,87538e1ea7cca5b6bfae5ff32bc5e959cd2bfbab,SMH,etf_tech,The Economic Times,2026-11-27T05:35:00+00:00
+64,6416504c75eb6a02245f45966e1d5eb78bff1e12,SMH,etf_tech,The Economic Times,2026-11-26T03:48:00+00:00
+65,e425997e9831871f792d11aa0ce07cb7dbfcb597,NVDA,stocks_us_technology,Investor's Business Daily,2026-11-27T18:48:43+00:00
+66,47d36298f1167433c4942ef46cec3738841e8e1c,SPY,etf_broad,U.Today,2026-11-30T16:33:05+00:00
+67,2b2b24843ea2f102f9357f447c8aede95e654901,QQQ,etf_broad,Wallstreet Online,2026-10-13T22:05:58+00:00
+68,ccd076e570fb9018b27bb950a51d46049ec5c66f,TSLA,stocks_us_industrials,Markets Insider,2026-10-09T23:00:21+00:00
+69,096277fb81257a9ccf3ce3e4ff7afd5ced620429,SMH,etf_tech,Seeking Alpha,2026-11-27T13:15:00+00:00
+70,2a83118aa4e390ed8ea65bfa956fc4865fe60008,GC=F,commodities,Lokmat Times,2026-10-24T13:18:50+00:00
+71,0d1868880de672e5ea9e73113ba4e4a8c34ea99c,MSFT,stocks_us_technology,The Economic Times,2026-10-07T06:21:00+00:00
+72,dd6d4c1a52e086f6cae1dc0e53d632a9d1f00d07,TSLA,stocks_us_industrials,CoinGape,2026-10-06T13:02:59+00:00
+73,6d285f9bee29cce3481a50de3f8e0d7801cd0f88,QQQ,etf_broad,Wallstreet Online,2026-10-11T22:20:57+00:00
+74,af2755865d3237568c3e0ba7aaf166c78fe0d3bd,BTC-USD,crypto,Crypto News,2026-10-25T08:38:17+00:00
+75,baab8640e3815527e85b2264aa16f25166871a13,BTC-USD,crypto,U.Today,2026-10-11T16:07:05+00:00
+76,b5ce482669055c2ee1e29331747ef78c01aeebc3,GC=F,commodities,Business Today,2026-10-24T11:42:46+00:00
+77,d203965ef155fd0df5c7e3da3f32040c77d21f03,GLD,market_indexes,Times Now,2026-10-12T04:21:06+00:00
+78,2821bb133233267514b05b006bf9494d14107e11,XLK,etf_tech,Australian Financial Review,2026-11-30T04:48:06+00:00
+79,7d1390f4277779e51e02c6c719967071c2692caf,TSLA,stocks_us_industrials,Seeking Alpha,2026-10-06T14:12:43+00:00
+80,d1a9b0fdfefd9b1744f982edbd39648262d8e476,TLT,etf_bonds,Business Standard,2026-10-11T09:48:39+00:00
+81,99a8d0c4e7424a2cd0a3ca14fdb347a8f2410936,NVDA,stocks_us_technology,NDTV Profit,2026-10-21T18:25:09+00:00
+82,c1ced588590d8277c3a6d1d3f10425cc0ae94da2,NVDA,stocks_us_technology,The Motley Fool Canada,2026-10-14T00:30:00+00:00
+83,d2c5dafc76cc9beb8175336acbf02b363cbe46a0,GC=F,commodities,The Economic Times,2026-11-27T09:56:00+00:00
+84,9fe01d946e2f34a49a2d9eb0082875a6d037d63f,GC=F,commodities,Livemint,2026-12-07T09:10:35+00:00
+85,2e4b9d3268083d0213601156192c8df7e6c6390b,GS,stocks_us_finance,Markets Insider,2026-11-25T23:10:19+00:00
+86,fcf6e10d7324154cd2d1d25ddbc97c1e197f9cef,SI=F,commodities,CNBC TV18,2026-10-13T10:30:31+00:00
+87,84568ab0bd4d962ffc343aba5913c1cc1fb6ae1c,QQQ,etf_broad,EUROPE SAYS,2026-10-10T18:01:20+00:00
+88,b80fa12ce7733938aac24ed39193e663d50ca8f1,TSLA,stocks_us_industrials,International Business Times,2026-10-06T15:53:59+00:00
+89,45d5e223f1c8a4cc2d63f6b7ca971240d8a90279,BA,stocks_us_industrials,Markets Insider,2026-11-26T19:29:07+00:00
+90,f5e3f6d69bd513fcf2c1f37df346c1d892427ec6,NVDA,stocks_us_technology,Seeking Alpha,2026-10-13T22:19:23+00:00
+91,38131495d384d886838ce77ab2c607a6f93c4e31,GC=F,commodities,NDTV Profit,2026-10-26T00:50:24+00:00
+92,9b677f9daa2a0c6b130240c9d760e9dcf0b85b0f,ASML.AS,stocks_europe,Investor's Business Daily,2026-10-09T20:39:36+00:00
+93,31c43ecd2429920a10b8774b23655556b8a8d8bd,SI=F,commodities,Moneycontrol,2026-10-14T02:27:28+00:00
+94,eee0581e6b628ec2275da007fbc22925ad1a2266,XLK,etf_tech,Fortune,2026-11-30T00:10:44+00:00
+95,ece5a001023957a1edd989fe2b541c370512abd2,SHY,etf_bonds,Hindustan Times,2026-10-13T11:25:41+00:00
+96,b4185c6ce25e5c2feb67003abad3efd327b2324d,ACWI,etf_broad,Fortune,2026-11-26T16:47:23+00:00
+97,bcbc81ac518039b35e7a3fa22b59de36e2ed589b,MSFT,stocks_us_technology,MarketScreener,2026-10-06T20:00:38+00:00
+98,d711737d00dcac255b742b44d851cadd80615da9,XLB,etf_energy_materials,Markets Insider,2026-11-26T01:20:12+00:00
+99,9101d8c4e0cba40d4dfb6ce9e0f28f44ed328e82,GC=F,commodities,The Indian Express,2026-10-17T05:12:31+00:00
+100,0cb098a33b8d5f55b091161d0fc177a4c1854fdc,XLE,etf_energy_materials,The Economic Times,2026-10-08T01:57:00+00:00
+101,c314b08cab767131458f720686cdd6dae4eac0c5,GC=F,commodities,Livemint,2026-11-27T12:07:07+00:00
+102,94214ca74b394cf9612cafc8fbcf42fbe0b5ed2e,NVDA,stocks_us_technology,The Economic Times,2026-10-22T11:43:00+00:00
+103,118be99c47286546c95283e71c292163eb1f6e19,CL=F,commodities,CNBC,2026-10-12T06:22:54+00:00
+104,d59c6406bcb92f0522856504bb4e5059234cf681,AAPL,stocks_us_technology,Business Today,2026-11-26T09:15:08+00:00
+105,7eb082273759fb86fdbbb78e9c27919098431f1b,0005.HK,stocks_asia,Moneycontrol,2026-11-30T08:42:36+00:00
+106,8212e11477aa7546601d1dc1ba3d065b03f90f87,ETH-USD,crypto,Finbold,2026-10-10T15:35:01+00:00
+107,0d5774327f57e526a65dec5067b7ca2194f49177,QQQ,etf_broad,Wallstreet Online,2026-10-10T22:16:09+00:00
+108,2e0b0ebc06592e35a7c03f92e575f7f41a0895e7,QQQ,etf_broad,Worcester Telegram & Gazette,2026-10-11T10:45:47+00:00
+109,3ebb6bc7b91ad76ec9b15a1b45ae7639dfed4b5c,TLT,etf_bonds,Moneycontrol,2026-12-03T08:29:15+00:00
+110,2ae5ac1a613bdf99b82643d971af31b1b5cc593b,XLK,etf_tech,The Economic Times,2026-11-28T07:29:00+00:00
+111,1f8cae6c693c305ea7db960777d7978c5524adbd,XRP-USD,crypto,U.Today,2026-11-27T14:31:30+00:00
+112,63dc7b7d0d37d0bcfbbc426c234f2495c1750bd7,XLE,etf_energy_materials,Portfolio Adviser,2026-10-08T08:27:46+00:00
+113,194600dbb4f99350e35e0bfe038e5637259d267d,XLF,etf_other_sectors,Deccan Chronicle,2026-11-30T05:59:24+00:00
+114,7495c5c39ed1fc5eb0de15845dfd08682aeadc68,VZ,stocks_us_telecom,Seeking Alpha,2026-11-29T15:52:59+00:00
+115,6fa35b00e531a0baf5f54b1ae293831d7f0ed46d,XLE,etf_energy_materials,EUROPE SAYS,2026-10-12T01:24:31+00:00
+116,d6047b8c3f5061680a80f674843ccd3baa728068,CL=F,commodities,EUROPE SAYS,2026-10-11T18:41:11+00:00
+117,8382a8bb60597c47eb21e9d919b1f4d0ba64cf32,META,stocks_us_technology,NDTV Profit,2026-10-10T06:36:53+00:00
+118,6a05d54eaa629023f0abef6e55fbb20dec60215b,XLRE,etf_other_sectors,Seeking Alpha,2026-11-30T12:43:38+00:00
+119,f1299931f00b86caf221bc98aeba917d06a93d34,ASML.AS,stocks_europe,Markets Insider,2026-10-08T05:15:31+00:00
+120,58ef46c1dd1131d7febfe218ec2faf294e1eb1f0,CL=F,commodities,MarketScreener,2026-10-12T06:01:55+00:00
+121,f4734011ea00b4000d772f3055a6a4a8cceb76f5,GC=F,commodities,Business Today,2026-10-14T06:02:48+00:00
+122,3412a0ddd6a7ad4812ae72a95c4ca5e683238498,SI=F,commodities,Business Today,2026-10-13T05:37:55+00:00
+123,6a41d694dd9f4b4a5ebcd31fc34d8f8bb9085923,SMH,etf_tech,Seeking Alpha,2026-11-25T15:59:59+00:00
+124,cbe03653a211b0960c5b8ddfa3d3cc309eac6ad9,DBK.DE,stocks_europe,CNBC,2026-10-12T14:09:53+00:00
+125,173e7e14b1e263f3cf91eadac480645946535552,GLD,market_indexes,The Economic Times,2026-10-12T02:11:00+00:00
+126,6edb78c1dadf1a7f60ce48803f49282bd0af1bf0,DOGE-USD,crypto,U.Today,2026-10-14T00:01:00+00:00
+127,0400ea5f0c76cb49a6a51da827ac8ff26cf0e54d,XLE,etf_energy_materials,Reuters,2026-10-08T10:49:04+00:00
+128,35835ee186b120ab00bde230635b2ae298f29c19,GC=F,commodities,The Indian Express,2026-10-14T05:06:03+00:00
+129,1003db9c9490a4080de1b52366efa01134c48d51,META,stocks_us_technology,CoinGape,2026-10-09T10:39:30+00:00
+130,2ab1b235270622a292f60b60bddc620413a003bc,QQQ,etf_broad,Markets Insider,2026-10-12T01:47:31+00:00
+131,cc827dad2d29eb4707d9fe31920dd392efaf6373,QQQ,etf_broad,MarketScreener,2026-10-12T06:19:00+00:00
+132,cc1c5de5a07aec49fdb177e582970aa010eb4b39,BTC-USD,crypto,Crypto News,2026-11-28T09:00:00+00:00
+133,2656c7506ee66aa65a30bbe288bf1c4a0f555d7e,ACWI,etf_broad,PerthNow,2026-11-27T02:32:00+00:00
+134,73382bc9f771043a3aaafbe6c9b2fd8c7bdbc9bd,QQQ,etf_broad,Markets Insider,2026-10-12T03:45:24+00:00
+135,563c8d09078c6268fa4978341a1236c929e7d883,NVDA,stocks_us_technology,The Economic Times,2026-10-09T06:26:00+00:00
+136,2e6f5d6d265e2a3321db4f46a800d75119ec33d5,ASML.AS,stocks_europe,CNBC,2026-10-09T22:22:35+00:00
+137,e92368c0211643b47938b6f3a9b0630c44d6f351,NFLX,stocks_us_consumer,Breitbart News Network,2026-11-27T10:19:53+00:00
+138,f20817b238416cea0cd09e88ab0450fd96b48e2c,SHY,etf_bonds,MarketScreener,2026-10-13T12:58:47+00:00
+139,614b407237f7f24ac8122a34ab5c347bfd5e57b9,XLB,etf_energy_materials,Bnn Bloomberg,2026-11-24T21:29:09+00:00
+140,eb1d4e3fb86d78e1dc6f8abcc5ea4f1be51012e9,NVDA,stocks_us_technology,Fortune,2026-10-10T13:17:17+00:00
+141,78cb94c27447a9985a3f77c628d3616aef54b83d,TLT,etf_bonds,Moneycontrol,2026-11-26T03:34:44+00:00
+142,1ca45013dccfbff2cb21dd9f5c7350d1732a2c27,GC=F,commodities,Times Now,2026-10-14T03:51:21+00:00
+143,20d207c5a096503ed99ab3ee6daae5cf7adc710f,TSLA,stocks_us_industrials,Markets Insider,2026-10-09T18:41:56+00:00
+144,647a7f6ae309118839c7a1eb98f70b0e71ad9047,XLV,etf_other_sectors,Markets Insider,2026-11-29T23:40:06+00:00
+145,db6bac19c6e913233456b83a19f3de6818fccf3e,TLT,etf_bonds,Moneycontrol,2026-10-09T14:00:09+00:00
+146,db51fea50968ea829715c08cefb645717f75a08d,AAPL,stocks_us_technology,Markets Insider,2026-10-09T20:28:08+00:00
+147,8b5a6c3e1afc2bd5a0ad35a2293f806b8439ab93,GC=F,commodities,Livemint,2026-11-27T12:50:49+00:00
+148,cfd16db06883a48f98d9e09ccff6764ca0eeadea,TLT,etf_bonds,The Economic Times,2026-11-25T05:29:00+00:00
+149,635fed16b639f20f629f286fdeb2f89bb90c5b5e,XLK,etf_tech,Markets Insider,2026-11-27T20:55:14+00:00
+150,6dac040a64e053c2f4df884aa98fad632d76ce44,MSFT,stocks_us_technology,MarketScreener,2026-10-05T20:01:13+00:00
+151,159b78c7ff100e502c765acae3d6c2a60fce2099,SMH,etf_tech,The North Bay Nugget,2026-11-30T15:36:16+00:00
+152,c5d5c594554c0f80f801537fb3688f78f8f4ea10,GC=F,commodities,Greater Kashmir,2026-11-27T13:15:45+00:00
+153,af9cd3928c3e06be3566a320d76e9ebe34005b46,ORCL,stocks_us_technology,SiliconANGLE News,2026-10-14T22:20:46+00:00
+154,33c66592ea702541adfe9209017c2e1bdb285599,MSFT,stocks_us_technology,Investor's Business Daily,2026-10-06T22:55:37+00:00
+155,9fd511e29f6641797f761ae705a4afdad7b67180,XLU,etf_other_sectors,The Financial Express,2026-11-30T06:45:16+00:00
+156,f54d43d699246a23a3a599883ef35916ff11aaec,DBK.DE,stocks_europe,CNBC,2026-10-15T10:49:14+00:00
+157,8a47b1bc8429de9e055d2941299b4c3014a77764,GC=F,commodities,Fortune,2026-10-13T13:05:44+00:00
+158,72ff271d6815ad8e41408df6ad65c0950c33f893,CL=F,commodities,Moneycontrol,2026-10-11T17:48:42+00:00
+159,c30289398982d239eec70b6f8aea1bf904d0b792,ASML.AS,stocks_europe,WTOP,2026-10-14T06:40:16+00:00
+160,a9d98fa6e110d88a55993367c259ccea40cd2905,TLT,etf_bonds,The Economic Times,2026-11-26T07:48:00+00:00
+161,7e627daba6b187c8b65d00c4cdaf8b7d19eaa048,GC=F,commodities,The Economic Times,2026-11-28T04:53:52+00:00
+162,2effd8aab6058c6673108144c555b0424d0876b3,CL=F,commodities,CNBC TV18,2026-10-12T06:35:26+00:00
+163,533aedb05f249eaae038738a0d0a32598a8aae84,GC=F,commodities,News18,2026-10-14T04:07:00+00:00
+164,ae33e61d980f4b936b600aaa38f2fce1756d4bcd,IWDA.AS,etf_broad,MarketScreener,2026-10-08T08:31:56+00:00
+165,39c5c47584f6ef8fd042608582fdaf5c77c3527f,MSFT,stocks_us_technology,Finbold,2026-10-12T13:49:09+00:00
+166,c7e210371ba78adefb9a0ad4fa7e314cda0c96f4,GC=F,commodities,Business Standard,2026-12-07T18:06:30+00:00
+167,d8d34cace7ac656b92a71d42bf0af9b829a78f88,NVDA,stocks_us_technology,NewsBytes,2026-10-09T11:00:11+00:00
+168,cfefdb2acd6fd534d19715bd1adeeee700465ac9,GC=F,commodities,NDTV Profit,2026-10-14T06:57:46+00:00
+169,f3cd1c16bbe2f48c81c15c0a8d6bb792bfece1a9,V,stocks_us_consumer,Outlook Business,2026-10-09T06:56:58+00:00
+170,cd8ded31d1840be146f9e08e6fb9754705d2e350,NVDA,stocks_us_technology,Livemint,2026-10-21T12:53:25+00:00
+171,701e0250a1dba35ae832e67fd6ea36f8d589fe63,ETH-USD,crypto,CoinDesk,2026-10-12T15:27:09+00:00
+172,f11f19a0cdaf48b11dd8fedf47125befc5a13131,0005.HK,stocks_asia,Business Today,2026-11-27T09:42:59+00:00
+173,071e1e0ff5d19880d75f5d80d1bb5d15b87f27cc,HG=F,commodities,MarketScreener,2026-10-09T10:16:07+00:00
+174,6876768edd90ee6971d31e89b93f8b76f4217056,SMH,etf_tech,The New Indian Express,2026-11-25T04:41:48+00:00
+175,c9eccdc4047820ea5b1f0efe66159e688a28209e,NVDA,stocks_us_technology,The Economic Times,2026-11-27T15:22:00+00:00
+176,a2dea02e58cb0d9168a09c8c92ddc996752b880c,SPY,etf_broad,The Economic Times,2026-12-07T14:38:00+00:00
+177,ca769f9265706f90a308f9a56d590a6831affb93,AAPL,stocks_us_technology,NDTV.com,2026-11-27T01:55:07+00:00
+178,cf96e53677b6874031d63383de9e3c4a201d5d9a,SPY,etf_broad,Seeking Alpha,2026-12-07T20:17:15+00:00
+179,d95d7db69c635eabfa9bde80b99a16cd41b05217,GC=F,commodities,NDTV Profit,2026-10-14T05:06:55+00:00
+180,f7d135c1a7aca921636df3a5bed52fea296db05c,GLD,market_indexes,MarketScreener,2026-10-09T10:12:32+00:00
+181,5f763168da6d035f25a51a6180a8868a32a6fb78,GC=F,commodities,The Economic Times,2026-10-17T06:15:37+00:00
+182,8f454497047af94bcacfeeba2d87c3c85a3846ea,TSLA,stocks_us_industrials,NDTV.com,2026-10-06T02:11:38+00:00
+183,2b596118749da381259f78a9b45086302f2b898a,TSLA,stocks_us_industrials,MarketScreener,2026-10-12T15:12:42+00:00
+184,a770996a63aa1fa2475462a9139a194bbc165910,CSPX.AS,etf_broad,MarketScreener,2026-10-13T17:20:41+00:00
+185,649744fe392c12e0b379c9cfa8e250e02eeda2be,BTC-USD,crypto,Crypto Breaking News,2026-10-24T23:51:53+00:00
+186,35617e61fc81a01d6978f7e2e87c904fa4225dce,ACWI,etf_broad,EUROPE SAYS,2026-11-26T19:18:13+00:00
+187,9715fd22290d753e6889d27f11c43f3f580e73d1,SPY,etf_broad,The Economic Times,2026-11-30T21:12:00+00:00
+188,44e5c9f32b2c15bdd2cb5b2aeafc6053b15bf01a,SPY,etf_broad,ABC17News.com,2026-10-10T16:39:57+00:00
+189,edc64fc71cf4905dbf3d660fa394da9569632f16,GC=F,commodities,ThePrint,2026-12-07T13:15:04+00:00
+190,9208937191da4df428044d0629e29294f90f5cfa,QQQ,etf_broad,Livemint,2026-10-14T01:18:46+00:00
+191,0961c42d8164bc3943aa2a771cab9855d5a90c54,XLF,etf_other_sectors,The Economic Times,2026-11-25T03:47:00+00:00
+192,ee88ea26811fc2f71fb1e0688b33a3396a41cbf0,NVDA,stocks_us_technology,Business Today,2026-10-12T11:29:34+00:00
+193,4e9832c30c8708d895bc2c5566a795a2398c0e43,GC=F,commodities,The Nation,2026-11-28T14:06:39+00:00
+194,21ca682dd9f8bc319c5ef3130b79da9aa46e4dfc,SPY,etf_broad,Investor's Business Daily,2026-11-30T12:20:42+00:00
+195,f6a4cec7da7206c43f9f72baff6e855746237731,XLK,etf_tech,New York Post,2026-11-30T17:00:44+00:00
+196,aeb538613825705e9f419ad95078f89b84b454f8,XLRE,etf_other_sectors,The Financial Express,2026-11-25T12:40:50+00:00
+197,bcf65a8cc3bcad1e6bb1f5e2fea8b1004c0276d3,GC=F,commodities,Livemint,2026-10-25T09:31:50+00:00
+198,8604d6cac1cbeab687864deec6c927e04d1d9702,IEF,etf_bonds,Devdiscourse,2026-10-09T16:45:31+00:00
+199,5f0aca4a9fa9f5026af0d4ebfeb83f0a15f4079b,QQQ,etf_broad,Finbold,2026-10-11T09:56:22+00:00
+200,e31880989031fc71ec626983446f6803bee3b5f1,CL=F,commodities,The New Zealand Herald,2026-10-11T22:30:21+00:00

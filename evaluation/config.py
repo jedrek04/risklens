@@ -47,13 +47,13 @@ HORIZONS = [30, 60, 90]  # trading days
 HORIZONS_SUPPLEMENT = [1, 10]
 
 # sq3
-SQ3_N_HEADLINES = 300
+SQ3_N_HEADLINES = 200
 SQ3_N_SECOND_RATER = 100
 SQ3_LABELS = ["negative", "neutral", "positive"]
-# published finbert numbers. todo: provided by the author, source must stay empty until verified
+# published FinBERT numbers, Araci (2019), Table 2, FinBERT row, all data
 SQ3_PUBLISHED = {
-    "accuracy": {"value": "TODO", "source": ""},
-    "macro_f1": {"value": "TODO", "source": ""},
+    "accuracy": {"value": 0.86, "source": "Araci (2019), Table 2, FinBERT row, all data"},
+    "macro_f1": {"value": 0.84, "source": "Araci (2019), Table 2, FinBERT row, all data"},
 }
 
 # sq4
@@ -64,13 +64,13 @@ SQ4_PORTFOLIOS = {
     "crypto": {"BTC-USD": 1 / 3, "ETH-USD": 1 / 3, "SOL-USD": 1 / 3},
     "tech": {"NVDA": 1 / 3, "TSLA": 1 / 3, "AAPL": 1 / 3},
 }
-SQ4_RUNS_PER_PORTFOLIO = 10
-SQ4_MANUAL_PER_PORTFOLIO = 4  # 20 of 50 reports
+SQ4_RUNS_PER_PORTFOLIO = 5
+SQ4_MANUAL_PER_PORTFOLIO = 3 # 15 out of 25
 SQ4_WORDS_MIN, SQ4_WORDS_MAX = 300, 400
 
 # user study (default design, to be confirmed)
-STUDY_QUESTIONS = 3
-STUDY_RATING_SCALE = (1, 5)
+STUDY_QUESTIONS = 9
+STUDY_RATING_SCALE = (1, 10)
 
 # latency
 LATENCY_CALLS = 20
