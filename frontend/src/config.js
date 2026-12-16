@@ -14,6 +14,8 @@ export const API_URL = import.meta.env.VITE_API_URL ?? '/api'
 
 export const HORIZON_CHOICES = [10, 30, 90]
 
+export const SURVEY_URL = 'https://forms.gle/qqokrYvoGyoDJiU7A'
+
 // Firebase web app settings. these are public identifiers, not secrets.
 // Firebase console > Project settings > Your apps > Web app > SDK setup and configuration
 export const FIREBASE_CONFIG = {

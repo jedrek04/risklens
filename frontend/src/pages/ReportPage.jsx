@@ -4,6 +4,7 @@ import ReportPaper from '../components/report/ReportPaper'
 import ReportProgress from '../components/report/ReportProgress'
 import Verification from '../components/report/Verification'
 import '../components/report/report.css'
+import { SURVEY_URL } from '../config'
 import { factIndex, flattenFacts, reportTexts, verifiedCount } from '../lib/report'
 
 function Ready({ result, onAgain }) {
@@ -40,6 +41,9 @@ function Ready({ result, onAgain }) {
           <button className="btn primary" onClick={() => window.print()}>Download PDF</button>
           <button className="btn" onClick={copy}>{copied ? 'Copied ✓' : 'Copy text'}</button>
           <button className="btn ghost wide-btn" onClick={onAgain}>Write it again</button>
+          {SURVEY_URL && (
+            <a className="btn wide-btn" href={SURVEY_URL} target="_blank" rel="noopener noreferrer">Take the survey</a>
+          )}
         </div>
       </aside>
     </div>

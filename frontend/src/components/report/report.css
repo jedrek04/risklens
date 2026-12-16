@@ -39,6 +39,7 @@
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .wide-btn { grid-column: 1 / -1; }
 .btn.ghost { background: transparent; }
+a.btn { display: block; text-align: center; text-decoration: none; color: inherit; }
 
 .raw h2 { margin-bottom: 4px; }
 .raw h3 { margin: 16px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-3); }
