@@ -69,8 +69,8 @@ SQ4_MANUAL_PER_PORTFOLIO = 3 # 15 out of 25
 SQ4_WORDS_MIN, SQ4_WORDS_MAX = 300, 400
 
 # user study (default design, to be confirmed)
-STUDY_QUESTIONS = 9
-STUDY_RATING_SCALE = (1, 10)
+STUDY_QUESTIONS = 10
+STUDY_RATING_SCALE = (1, 7)
 
 # latency
 LATENCY_CALLS = 20
