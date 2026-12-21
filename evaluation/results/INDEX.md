@@ -44,7 +44,25 @@ figure numbers refer to the final version of the thesis.
 
 ## SQ4: report quality
 
-Results will be added after the study.
+| File | What it is | Thesis |
+|---|---|---|
+| `04_sq4_survey.ipynb` | The notebook (in `evaluation/`) that reads `inputs/sq4_survey.csv` and writes all the files below | SQ4 survey results, Section 4.5 |
+| `sq4_q1_experience_counts.csv` | Q1, how long the respondents have been investing: count and share per answer | SQ4 survey results, Section 4.5 |
+| `sq4_q2_frequency_counts.csv` | Q2, how often the respondents look at or change their investments: count and share per answer | SQ4 survey results, Section 4.5 |
+| `sq4_likert_summary.csv` | Q3 to Q10: n, mean, median, and the share who agreed (answer 5 to 7) with a 95% Wilson interval | SQ4 survey results, Section 4.5 |
+| `sq4_paired_report_minus_results.csv` | Mean difference (report minus results screen) for Q4−Q3, Q6−Q5 and Q8−Q7, and how many rated the report higher, equal or lower | SQ4 survey results, Section 4.5 |
+| `sq4_likert_stacked.png` | Stacked bars with the share of each answer (1 to 7) for Q3 to Q10 | SQ4 survey results, Section 4.5 |
+| `sq4_likert_distribution.csv` | Number of answers in each of the 7 categories for Q3 to Q10, the numbers behind the stacked bars | SQ4 survey results, Section 4.5 |
+| `sq4_by_experience_means.csv` | Mean answer to Q3 to Q10 for each Q1 group (how long investing), with group size | SQ4 survey results, Section 4.5 |
+| `sq4_by_experience_agreed.csv` | Number who agreed (answer 5 or higher) as "k of n" for Q3 to Q10, for each Q1 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_experience_paired.csv` | Mean paired difference (report minus results screen) for each Q1 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_experience_scores.csv` | Mean results screen score (Q3, Q5, Q7), mean report score (Q4, Q6, Q8) and the gap, for each Q1 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_frequency_means.csv` | Mean answer to Q3 to Q10 for each Q2 group (how often looking), with group size | SQ4 survey results, Section 4.5 |
+| `sq4_by_frequency_agreed.csv` | Number who agreed (answer 5 or higher) as "k of n" for Q3 to Q10, for each Q2 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_frequency_paired.csv` | Mean paired difference (report minus results screen) for each Q2 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_frequency_scores.csv` | Mean results screen score, mean report score and the gap, for each Q2 group | SQ4 survey results, Section 4.5 |
+| `sq4_by_group_scores.png` | Two panels (Q1 and Q2 groups): results screen score and report score as bars, with group sizes | SQ4 survey results, Section 4.5 |
+| `sq4_by_group_crosstab_q1_q2.csv` | Number of respondents in each combination of Q1 and Q2 | SQ4 survey results, Section 4.5 |
 
 ## Other
 
