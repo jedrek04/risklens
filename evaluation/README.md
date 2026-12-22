@@ -16,8 +16,8 @@ run from the repo root. notebooks run top to bottom, seeds are fixed (`config.py
 ## layout
 - `config.py` all frozen choices
 - `helpers.py` tests, benchmarks and metrics (added in step 3)
-- `01_sq1_anomaly` .. `05_sq4_user_study` notebooks (added step by step)
-- `inputs/` small committed inputs for sq3, sq4 and the user study (no headline text)
+- `01_sq1_anomaly`, `02_sq2_var_backtest`, `03_sq3_sentiment`, `04_sq4_survey`, `05_sq4_accuracy` notebooks (added step by step)
+- `inputs/` small committed inputs for sq3 and sq4 (no headline text)
 - `results/` charts (png, 300 dpi) and tables (csv), `INDEX.md` maps them to the thesis
 - `data/` downloaded prices, gitignored
 - `maintainer/` scripts that need the author's gcp, gnews, gemini or deployed api. notebooks never call them
@@ -39,3 +39,22 @@ the headline text is not published. so the labels and the finbert scores can be 
 - `import_sq3_labels.py` checks the filled labeling sheets and writes `inputs/sq3_labels.csv`
 - `run_sq3_finbert.py` runs finbert on the sample (needs the environment of the app, with torch and transformers)
 - `export_sq3_errors.py` writes a private list of the headlines where finbert and the author disagree
+
+## sq4: survey and report accuracy (notebooks 04 and 05)
+`04_sq4_survey.ipynb` summarises the google form answers of the people who saw the results screen and the written report: counts for the two background questions, mean, median and share who agreed (with a wilson interval) for each statement, the paired difference between report and results screen, the same tables by group (how long investing, how often looking), and two charts. it is descriptive only, with no significance tests. it reads `inputs/sq4_survey.csv` (a timestamp column and the questions). the notebook never loads the timestamp.
+
+`05_sq4_accuracy.ipynb` measures how accurate the written reports are. the author read the first `SQ4_MANUAL_PER_PORTFOLIO` reports of each portfolio in `SQ4_PORTFOLIOS` one sentence at a time (a recommendation counts as one sentence) and gave each sentence a label (correct, incorrect, unsupported or not a claim) and a type (single or combined). the notebook calculates the share of each label with a wilson interval, overall, by type and by portfolio, lists every sentence that was not correct, and reports how often the app's own number check rejected a draft, the length of the reports and how much news was available for the assets. it is descriptive, the groups are small and the results only describe this sample.
+
+to run either notebook, follow the steps in "run" above, open it and click run all. it takes a few seconds and needs no cloud access. notebook 05 reads these files from `inputs/`:
+- `sq4_labels.csv`: for each reviewed sentence the portfolio, run, section, sentence number, the sentence, its type, its label and an optional note
+- `sq4_reports/run_log.csv`: one row for every call to `/risk/report`, failed calls included, with the number of attempts and the issues of rejected drafts
+- `sq4_reports/<slug>_request.json`: the frozen request (risk, anomalies and sentiment results) that all reports of a portfolio were written from (top headlines removed, see below)
+- `sq4_reports/<slug>_run1.json` .. `_run5.json`: the reports written from that request (report, markdown, fact sheet and meta)
+- `sq4_review_sheet_labeled.xlsx`: the filled review sheet that `sq4_labels.csv` was imported from. it also holds the rules, the fact sheets and the number helper
+
+the request files hold the portfolio and the risk, anomaly and sentiment results that the reports were written from. the lists of top headlines in the sentiment results (top_positive and top_negative: title, source, url, date and score of each headline) were removed from the saved files after the reports were made, so the repo holds no headline text. the app's report code ignores these lists, so the fact sheet built from a request is the same with and without them (checked for all five portfolios, and equal to the fact sheet stored in each report file). the notebooks use only the status and the number of headlines.
+
+the scripts in `maintainer/`:
+- `run_sq4_reports.py` writes the reports. for each portfolio it runs the three analyses once on the deployed api, saves the request, and posts it to `/risk/report` until there are `SQ4_RUNS_PER_PORTFOLIO` reports (a failed call is replaced, at most 10 calls per portfolio). it is a dry run unless `--run` is given. `--run` needs a gcloud login and calls the deployed api, which uses gnews and gemini
+- `make_sq4_review_sheet.py` builds the review sheet (`maintainer/sq4_review_sheet.xlsx`) from the reports to read: one row per sentence, a rules tab and a tab with the fact sheet of each portfolio. it only reads local files
+- `import_sq4_labels.py` checks the filled sheet (same sentences, valid labels and types) and writes `inputs/sq4_labels.csv`. it only reads local files

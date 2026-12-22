@@ -1,0 +1,26 @@
+portfolio,run,reviewed,words
+5 assets,1,True,280
+5 assets,2,True,315
+5 assets,3,True,332
+5 assets,4,False,347
+5 assets,5,False,349
+SPY,1,True,291
+SPY,2,True,280
+SPY,3,True,286
+SPY,4,False,297
+SPY,5,False,269
+SPY/TLT/GLD/EEM,1,True,348
+SPY/TLT/GLD/EEM,2,True,293
+SPY/TLT/GLD/EEM,3,True,328
+SPY/TLT/GLD/EEM,4,False,330
+SPY/TLT/GLD/EEM,5,False,313
+crypto,1,True,299
+crypto,2,True,315
+crypto,3,True,297
+crypto,4,False,253
+crypto,5,False,324
+tech,1,True,266
+tech,2,True,303
+tech,3,True,305
+tech,4,False,313
+tech,5,False,296

@@ -1,0 +1,3 @@
+scope,reports,min_words,max_words,below_min,within_range,above_max
+all saved reports,25,253,349,12,13,0
+reports read by hand,15,266,348,8,7,0

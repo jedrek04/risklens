@@ -1,0 +1,17 @@
+portfolio,ticker,status,headlines
+5 assets,AAPL,ok,24
+5 assets,MSFT,ok,12
+5 assets,SPY,ok,10
+5 assets,GC=F,ok,30
+5 assets,BTC-USD,ok,10
+SPY,SPY,ok,10
+SPY/TLT/GLD/EEM,SPY,ok,10
+SPY/TLT/GLD/EEM,TLT,ok,19
+SPY/TLT/GLD/EEM,GLD,low_confidence,4
+SPY/TLT/GLD/EEM,EEM,ok,16
+crypto,BTC-USD,ok,10
+crypto,ETH-USD,ok,19
+crypto,SOL-USD,low_confidence,4
+tech,NVDA,ok,27
+tech,TSLA,ok,15
+tech,AAPL,ok,24

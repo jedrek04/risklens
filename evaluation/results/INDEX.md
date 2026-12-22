@@ -63,6 +63,20 @@ figure numbers refer to the final version of the thesis.
 | `sq4_by_frequency_scores.csv` | Mean results screen score, mean report score and the gap, for each Q2 group | SQ4 survey results, Section 4.5 |
 | `sq4_by_group_scores.png` | Two panels (Q1 and Q2 groups): results screen score and report score as bars, with group sizes | SQ4 survey results, Section 4.5 |
 | `sq4_by_group_crosstab_q1_q2.csv` | Number of respondents in each combination of Q1 and Q2 | SQ4 survey results, Section 4.5 |
+| `05_sq4_accuracy.ipynb` | The notebook (in `evaluation/`) that reads `inputs/sq4_labels.csv`, `inputs/sq4_reports/` and writes all the files below | SQ4 accuracy results, Section 4.5 |
+| `sq4_accuracy_label_counts.csv` | Number of reviewed sentences with each label (correct, incorrect, unsupported, not a claim) and the share of all rows | SQ4 accuracy results, Section 4.5 |
+| `sq4_accuracy_overall.csv` | Correct, incorrect and unsupported: count, share of the claims ("not a claim" left out) and 95% Wilson interval | SQ4 accuracy results, Section 4.5 |
+| `sq4_accuracy_by_type.csv` | The same counts, shares and intervals for single and combined sentences | SQ4 accuracy results, Section 4.5 |
+| `sq4_accuracy_by_portfolio.csv` | The same counts, shares and intervals for each portfolio | SQ4 accuracy results, Section 4.5 |
+| `sq4_accuracy_not_correct_sentences.csv` | Every sentence labeled incorrect or unsupported: portfolio, run, section, sentence, type, label | SQ4 accuracy results, Section 4.5 |
+| `sq4_number_check_calls.csv` | Report calls, and how many passed the app's number check on the first attempt, on the second attempt, and how many failed | SQ4 accuracy results, Section 4.5 |
+| `sq4_number_check_calls_by_portfolio.csv` | The same call counts for each portfolio | SQ4 accuracy results, Section 4.5 |
+| `sq4_number_check_issue_types.csv` | Kinds of issues recorded for the drafts that were rejected before a report passed | SQ4 accuracy results, Section 4.5 |
+| `sq4_number_check_rejected_numbers.csv` | Numbers that were in a rejected draft but not in the fact sheet, with the number of drafts for each | SQ4 accuracy results, Section 4.5 |
+| `sq4_report_words.csv` | Word count of each saved report (title, four paragraphs and recommendations, counted the way the app counts) | SQ4 accuracy results, Section 4.5 |
+| `sq4_report_word_range.csv` | Shortest and longest report, and how many are below, within and above the asked range (`SQ4_WORDS_MIN` to `SQ4_WORDS_MAX`), for all saved reports and for the reports read by hand | SQ4 accuracy results, Section 4.5 |
+| `sq4_news_availability.csv` | Number of sentiment results with status ok, low_confidence and unavailable, for each portfolio and in total | SQ4 accuracy results, Section 4.5 |
+| `sq4_news_availability_assets.csv` | Each asset of the test portfolios with its sentiment status and number of headlines | SQ4 accuracy results, Section 4.5 |
 
 ## Other
 

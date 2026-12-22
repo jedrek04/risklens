@@ -1,0 +1,5 @@
+label,count,share_of_all_rows
+correct,236,0.9711934156378601
+incorrect,0,0.0
+unsupported,2,0.00823045267489712
+not a claim,5,0.0205761316872428
