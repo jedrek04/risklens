@@ -31,8 +31,6 @@ TICKERS = [
     "VZ", "T",  # stocks_us_telecom
     "NEM", "FCX",  # stocks_us_materials
 ]
-# fixed search or filter bugs since the first collection (plurals, theme queries) plus new country etfs.
-# run on a different day than TICKERS to stay under the daily limit
 RETRY = ["EEM", "VWO", "GDX", "URA", "VTI", "EPOL", "INDA"]
 DAILY_LIMIT = 100  # gnews free plan
 

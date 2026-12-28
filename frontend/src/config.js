@@ -17,7 +17,6 @@ export const HORIZON_CHOICES = [10, 30, 90]
 export const SURVEY_URL = 'https://forms.gle/qqokrYvoGyoDJiU7A'
 
 // Firebase web app settings. these are public identifiers, not secrets.
-// Firebase console > Project settings > Your apps > Web app > SDK setup and configuration
 export const FIREBASE_CONFIG = {
   apiKey: 'AIzaSyDq1TAT_7zP9LBT0AYNI1Ij36e1j7ckpUg',
   authDomain: 'risklens-498721.firebaseapp.com',

@@ -1,4 +1,3 @@
-# all frozen choices for the evaluation. change nothing here after a run.
 import os
 from pathlib import Path
 
@@ -18,8 +17,6 @@ SQ1_SERIES = {
     "SPY": {"SPY": 1.0},
     "portfolio": {"SPY": 0.5, "TLT": 0.3, "GLD": 0.2},
 }
-# draft event periods, NOT verified. the onset day inside each period is computed by the rule below.
-# add a source for each before the numbers go into the thesis.
 SQ1_EVENTS = {
     "2015 flash crash": {"start": "2015-08-01", "end": "2015-09-30", "source": ""},
     "Dec 2018 selloff": {"start": "2018-10-01", "end": "2018-12-31", "source": ""},
@@ -50,7 +47,7 @@ HORIZONS_SUPPLEMENT = [1, 10]
 SQ3_N_HEADLINES = 200
 SQ3_N_SECOND_RATER = 100
 SQ3_LABELS = ["negative", "neutral", "positive"]
-# published FinBERT numbers, Araci (2019), Table 2, FinBERT row, all data
+# published FinBERT numbers
 SQ3_PUBLISHED = {
     "accuracy": {"value": 0.86, "source": "Araci (2019), Table 2, FinBERT row, all data"},
     "macro_f1": {"value": 0.84, "source": "Araci (2019), Table 2, FinBERT row, all data"},
@@ -65,10 +62,10 @@ SQ4_PORTFOLIOS = {
     "tech": {"NVDA": 1 / 3, "TSLA": 1 / 3, "AAPL": 1 / 3},
 }
 SQ4_RUNS_PER_PORTFOLIO = 5
-SQ4_MANUAL_PER_PORTFOLIO = 3 # 15 out of 25
+SQ4_MANUAL_PER_PORTFOLIO = 3
 SQ4_WORDS_MIN, SQ4_WORDS_MAX = 300, 400
 
-# user study (default design, to be confirmed)
+# user study
 STUDY_QUESTIONS = 10
 STUDY_RATING_SCALE = (1, 7)
 
